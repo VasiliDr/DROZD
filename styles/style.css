@@ -61,7 +61,7 @@ nav a.active {
     align-items: center;
     color: white;
     background: linear-gradient(90deg, rgba(107, 91, 40, 0.4), rgba(28, 54, 45, .05)),
-                url("/assets/images/DSC_03046.jpg") center/cover;
+                url("./assets/images/DSC_03046.jpg") center/cover;
 }
 
 .hero-content {
