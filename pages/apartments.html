@@ -64,15 +64,23 @@
             <h2>Бронирование</h2>
             <p class="price">от 150 BYN <small>/ сутки</small></p>
             <p>Укажите желаемые даты</p>
-            <form action="mailto:viktoryiadrozd@gmail.com" method="post" enctype="text/plain" accept-charset="UTF-8">
+            <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="3e659a36-dbad-4beb-8bb5-5b95f9d9373e">
+                <input type="hidden" name="subject" value="Новый запрос на бронирование">
+                <input type="checkbox" name="botcheck" style="display: none;">
                 <label for="arrival">Дата заезда</label>
-                <input type="date" id="arrival" name="Дата заезда">
+                <input type="date" id="arrival" name="Дата заезда" required>
                 <label for="departure">Дата выезда</label>
-                <input type="date" id="departure" name="Дата выезда">
+                <input type="date" id="departure" name="Дата выезда" required>
                 <label for="guests">Количество гостей</label>
                 <select id="guests" name="Количество гостей">
-                    <option>1 гость</option><option>2 гостя</option><option>3 гостя</option><option>4 гостя</option>
+                    <option value="1 гость">1 гость</option>
+                    <option value="2 гостя">2 гостя</option>
+                    <option value="3 гостя">3 гостя</option>
+                    <option value="4 гостя">4 гостя</option>
                 </select>
+                <label for="contact">Телефон или мессенджер для связи</label>
+                <input type="text" id="contact" name="Контакт клиента" placeholder="+375 (29) 000-00-00" required>
                 <button class="button" type="submit">Отправить запрос</button>
             </form>
             <p class="small-note">Подтверждение дат – после связи с владельцем.</p>
