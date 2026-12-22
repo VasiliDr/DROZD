@@ -252,12 +252,12 @@ p {
     padding: 5px 0;
 }
 
-h2 a {
+p a {
   color: inherit; /* Наследует цвет заголовка */
   text-decoration: none; /* Убирает подчеркивание */
 }
 
-h2 a:hover {
+p a:hover {
   text-decoration: underline; /* Подчеркивание при наведении курсора */
 }
 
