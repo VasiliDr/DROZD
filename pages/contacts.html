@@ -38,17 +38,20 @@
 
         <section class="form-box">
             <h2>Написать сообщение</h2>
-            <form action="mailto:viktoryiadrozd@gmail.com" method="post" enctype="text/plain" accept-charset="UTF-8">
+            <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="3e659a36-dbad-4beb-8bb5-5b95f9d9373e">
+                <input type="hidden" name="subject" value="Новое сообщение с сайта (обратная связь)">
+                <input type="checkbox" name="botcheck" style="display: none;">
                 <label for="name">Ваше имя</label>
                 <input type="text" id="name" name="Имя" placeholder="Как к вам обращаться?" required>
                 <label for="email">Электронная почта</label>
                 <input type="email" id="email" name="Email" placeholder="name@gmail.com" required>
                 <label for="topic">Тема обращения</label>
                 <select id="topic" name="Тема">
-                    <option>Бронирование апартаментов</option>
-                    <option>Обучение</option>
-                    <option>Путешествие по Беларуси</option>
-                    <option>Сотрудничество</option>
+                    <option value="Бронирование апартаментов">Бронирование апартаментов</option>
+                    <option value="Обучение">Обучение</option>
+                    <option value="Путешествие по Беларуси">Путешествие по Беларуси</option>
+                    <option value="Сотрудничество">Сотрудничество</option>
                 </select>
                 <label for="message">Сообщение</label>
                 <textarea id="message" name="Сообщение" rows="5" placeholder="Напишите ваш вопрос..." required></textarea>
