@@ -252,6 +252,15 @@ p {
     padding: 5px 0;
 }
 
+h2 a {
+  color: inherit; /* Наследует цвет заголовка */
+  text-decoration: none; /* Убирает подчеркивание */
+}
+
+h2 a:hover {
+  text-decoration: underline; /* Подчеркивание при наведении курсора */
+}
+
 .gallery { 
   display: grid; 
   grid-template-columns: 1.6fr 1fr; 
